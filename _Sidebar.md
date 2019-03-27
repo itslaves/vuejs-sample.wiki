@@ -1,1 +1,1 @@
-1
+* [Newbie Guide](https://github.com/itslaves/vuejs-sample/wiki/newbie-guide)
