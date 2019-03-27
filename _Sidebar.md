@@ -1,1 +1,1 @@
-* [Newbie Guide](https://github.com/itslaves/vuejs-sample/wiki/Newbie-Guide)
+* [Setup Sample](https://github.com/itslaves/vuejs-sample/wiki/Setup-Sample)
