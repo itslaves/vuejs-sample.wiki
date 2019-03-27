@@ -1,2 +1,2 @@
-* [Setup Sample](https://github.com/itslaves/vuejs-sample/wiki/Setup-Sample)
+* [Setup Project](https://github.com/itslaves/vuejs-sample/wiki/Setup-Project)
 * [Implement Components](https://github.com/itslaves/vuejs-sample/wiki/Implement-Components)
