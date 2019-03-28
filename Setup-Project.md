@@ -34,3 +34,9 @@ vue add @vue/pwa # PWA 을 위한 플러그인 설치
 vue add router # 화면 라우팅을 위한 플러그인 설치
 vue add vuex # 상태 관리 패턴을 사용할 수 있는 플러그인 (Redux 와 유사한 개념 같음)
 ```
+
+3. Material 라이브러리를 설치한다.
+
+```bash
+vue add vuetify
+```
